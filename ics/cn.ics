@@ -1,0 +1,333 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//financial-calendar.github.io//fincal 2027//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:市場休業日 🇨🇳 中国
+X-WR-CALDESC:中国の市場休業日。休業日は各取引所・当局
+ の公表に基づきますが、変更される場合があります。
+ 取引・決済の際は必ず各取引所の最新の公表をご確認
+ ください。
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:20270101-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:元旦休暇 / New Year's Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:元旦休暇 / New Year's Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:元旦休暇 / New Year's Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270205-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:春節休暇 / Spring Festival holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:春節休暇 / Spring Festival holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270207-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:春節休暇 / Spring Festival holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270208-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:春節休暇 / Spring Festival holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270209-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:春節休暇 / Spring Festival holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270210-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:春節休暇 / Spring Festival holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:春節休暇 / Spring Festival holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270212-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:春節休暇 / Spring Festival holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270213-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:春節休暇 / Spring Festival holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270403-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:清明節休暇 / Qingming Festival holiday （出所：中国
+ 国務院（法定休日）） ※政府の休日通知に基づく（取
+ 引所の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270404-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:清明節休暇 / Qingming Festival holiday （出所：中国
+ 国務院（法定休日）） ※政府の休日通知に基づく（取
+ 引所の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270405-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:清明節休暇 / Qingming Festival holiday （出所：中国
+ 国務院（法定休日）） ※政府の休日通知に基づく（取
+ 引所の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270501-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:労働節休暇 / Labour Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:労働節休暇 / Labour Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270503-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:労働節休暇 / Labour Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270504-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:労働節休暇 / Labour Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270505-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:労働節休暇 / Labour Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270609-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:端午節 / Dragon Boat Festival （出所：中国国務院（
+ 法定休日）） ※政府の休日通知に基づく（取引所の公
+ 告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:中秋節 / Mid-Autumn Festival （出所：中国国務院（
+ 法定休日）） ※政府の休日通知に基づく（取引所の公
+ 告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:国慶節休暇 / National Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271002-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:国慶節休暇 / National Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271003-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:国慶節休暇 / National Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271004-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:国慶節休暇 / National Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271005-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:国慶節休暇 / National Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271006-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:国慶節休暇 / National Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271007-CN-exchange@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:🇨🇳 中国 証取休業日
+DESCRIPTION:国慶節休暇 / National Day holiday （出所：中国国務
+ 院（法定休日）） ※政府の休日通知に基づく（取引所
+ の公告前）。公告後に確認して更新します。
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

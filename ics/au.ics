@@ -1,0 +1,188 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//financial-calendar.github.io//fincal 2027//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:市場休業日 🇦🇺 オーストラリア
+X-WR-CALDESC:オーストラリアの市場休業日。休業日は各取
+ 引所・当局の公表に基づきますが、変更される場合が
+ あります。取引・決済の際は必ず各取引所の最新の公
+ 表をご確認ください。
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:20270101-AU-market@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🇦🇺 オーストラリア 市場休業日
+DESCRIPTION:元日 / New Year's Day （出所：ASX、ニューサウスウ
+ ェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270126-AU-market@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🇦🇺 オーストラリア 市場休業日
+DESCRIPTION:オーストラリアデー / Australia Day （出所：ASX、
+ ニューサウスウェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270326-AU-market@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:🇦🇺 オーストラリア 市場休業日
+DESCRIPTION:聖金曜日 / Good Friday （出所：ASX、ニューサウス
+ ウェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270327-AU-bank@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:🇦🇺 オーストラリア 銀行休業日
+DESCRIPTION:イースターサタデー / Easter Saturday （出所：ニ
+ ューサウスウェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270328-AU-bank@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:🇦🇺 オーストラリア 銀行休業日
+DESCRIPTION:イースターサンデー / Easter Sunday （出所：ニュ
+ ーサウスウェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270329-AU-market@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:🇦🇺 オーストラリア 市場休業日
+DESCRIPTION:イースターマンデー / Easter Monday （出所：ASX、
+ ニューサウスウェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270425-AU-market@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:🇦🇺 オーストラリア 市場休業日
+DESCRIPTION:アンザックデー / ANZAC Day （出所：ASX、ニュー
+ サウスウェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270426-AU-bank@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:🇦🇺 オーストラリア 銀行休業日
+DESCRIPTION:アンザックデー（振替） / ANZAC Day (additional day) 
+ （出所：ニューサウスウェールズ州政府（シドニー）
+ ）
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-AU-market@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:🇦🇺 オーストラリア 市場休業日
+DESCRIPTION:国王誕生日 / King's Birthday （出所：ASX、ニュー
+ サウスウェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-AU-bank@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:🇦🇺 オーストラリア 銀行休業日
+DESCRIPTION:バンク・ホリデー（NSW） / Bank Holiday (NSW) （出
+ 所：ニューサウスウェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271004-AU-bank@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:🇦🇺 オーストラリア 銀行休業日
+DESCRIPTION:レイバー・デー / Labour Day （出所：ニューサウ
+ スウェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271224-AU-early@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:🇦🇺 オーストラリア 証取半日取引
+DESCRIPTION:クリスマス前最終営業日 / Last Business day before Ch
+ ristmas Day：14:10（シドニー時間）で通常取引終了 （出所
+ ：ASX）
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271225-AU-market@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:🇦🇺 オーストラリア 市場休業日
+DESCRIPTION:クリスマス / Christmas Day （出所：ASX、ニューサ
+ ウスウェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271226-AU-market@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:🇦🇺 オーストラリア 市場休業日
+DESCRIPTION:ボクシングデー / Boxing Day （出所：ASX、ニュー
+ サウスウェールズ州政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271227-AU-market@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:🇦🇺 オーストラリア 市場休業日
+DESCRIPTION:クリスマス（振替） / Christmas Day (substitute for Sat
+ urday 25 December) （出所：ASX、ニューサウスウェールズ州
+ 政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271228-AU-market@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:🇦🇺 オーストラリア 市場休業日
+DESCRIPTION:ボクシングデー（振替） / Boxing Day (substitute for 
+ Sunday 26 December) （出所：ASX、ニューサウスウェールズ州
+ 政府（シドニー））
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271231-AU-early@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:🇦🇺 オーストラリア 証取半日取引
+DESCRIPTION:年内最終営業日 / Last Business day of the Year：14:10
+ （シドニー時間）で通常取引終了 （出所：ASX）
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

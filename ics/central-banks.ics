@@ -1,0 +1,365 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//financial-calendar.github.io//fincal 2027//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中銀会合（FOMC・日銀・ECB・BOE）
+X-WR-CALDESC:主要中央銀行の金融政策会合の日程（各行の
+ 公表に基づく。日程は変更される場合があります）。
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:20270126-CB-FOMC@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
+SUMMARY:🇺🇸 FOMC（米連邦公開市場委員会）
+DESCRIPTION:1/26〜1/27 開催（現地日付）。結果公表は最終日
+ の米東部時間14:00（日本時間では翌日未明）。 （出所
+ ：FRB）
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270316-CB-FOMC@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:🇺🇸 FOMC（米連邦公開市場委員会）
+DESCRIPTION:3/16〜3/17 開催（現地日付）。結果公表は最終日
+ の米東部時間14:00（日本時間では翌日未明）。 （出所
+ ：FRB）
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270427-CB-FOMC@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:🇺🇸 FOMC（米連邦公開市場委員会）
+DESCRIPTION:4/27〜4/28 開催（現地日付）。結果公表は最終日
+ の米東部時間14:00（日本時間では翌日未明）。 （出所
+ ：FRB）
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270608-CB-FOMC@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:🇺🇸 FOMC（米連邦公開市場委員会）
+DESCRIPTION:6/8〜6/9 開催（現地日付）。結果公表は最終日
+ の米東部時間14:00（日本時間では翌日未明）。 （出所
+ ：FRB）
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270727-CB-FOMC@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270729
+SUMMARY:🇺🇸 FOMC（米連邦公開市場委員会）
+DESCRIPTION:7/27〜7/28 開催（現地日付）。結果公表は最終日
+ の米東部時間14:00（日本時間では翌日未明）。 （出所
+ ：FRB）
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-CB-FOMC@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270916
+SUMMARY:🇺🇸 FOMC（米連邦公開市場委員会）
+DESCRIPTION:9/14〜9/15 開催（現地日付）。結果公表は最終日
+ の米東部時間14:00（日本時間では翌日未明）。 （出所
+ ：FRB）
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271026-CB-FOMC@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:🇺🇸 FOMC（米連邦公開市場委員会）
+DESCRIPTION:10/26〜10/27 開催（現地日付）。金融政策戦略会
+ 合（金利決定なし）。FRBの発表では、この会合は金融
+ 政策の戦略を議論する場で、政策決定の公表はない予
+ 定。 （出所：FRB）
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271116-CB-FOMC@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271118
+SUMMARY:🇺🇸 FOMC（米連邦公開市場委員会）
+DESCRIPTION:11/16〜11/17 開催（現地日付）。結果公表は最終
+ 日の米東部時間14:00（日本時間では翌日未明）。 （出
+ 所：FRB）
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270121-CB-BOJ@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270123
+SUMMARY:🇯🇵 日銀 金融政策決定会合
+DESCRIPTION:1/21〜1/22 開催（現地日付）。展望レポート公表
+ 回。 （出所：日本銀行）
+URL:https://www.boj.or.jp/mopo/mpmsche_minu/index.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270317-CB-BOJ@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:🇯🇵 日銀 金融政策決定会合
+DESCRIPTION:3/17〜3/18 開催（現地日付）。 （出所：日本銀
+ 行）
+URL:https://www.boj.or.jp/mopo/mpmsche_minu/index.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270427-CB-BOJ@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:🇯🇵 日銀 金融政策決定会合
+DESCRIPTION:4/27〜4/28 開催（現地日付）。展望レポート公表
+ 回。 （出所：日本銀行）
+URL:https://www.boj.or.jp/mopo/mpmsche_minu/index.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270610-CB-BOJ@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270612
+SUMMARY:🇯🇵 日銀 金融政策決定会合
+DESCRIPTION:6/10〜6/11 開催（現地日付）。 （出所：日本銀
+ 行）
+URL:https://www.boj.or.jp/mopo/mpmsche_minu/index.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270721-CB-BOJ@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270723
+SUMMARY:🇯🇵 日銀 金融政策決定会合
+DESCRIPTION:7/21〜7/22 開催（現地日付）。展望レポート公表
+ 回。 （出所：日本銀行）
+URL:https://www.boj.or.jp/mopo/mpmsche_minu/index.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270921-CB-BOJ@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270923
+SUMMARY:🇯🇵 日銀 金融政策決定会合
+DESCRIPTION:9/21〜9/22 開催（現地日付）。 （出所：日本銀
+ 行）
+URL:https://www.boj.or.jp/mopo/mpmsche_minu/index.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-CB-BOJ@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271030
+SUMMARY:🇯🇵 日銀 金融政策決定会合
+DESCRIPTION:10/28〜10/29 開催（現地日付）。展望レポート公
+ 表回。 （出所：日本銀行）
+URL:https://www.boj.or.jp/mopo/mpmsche_minu/index.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271216-CB-BOJ@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271218
+SUMMARY:🇯🇵 日銀 金融政策決定会合
+DESCRIPTION:12/16〜12/17 開催（現地日付）。 （出所：日本銀
+ 行）
+URL:https://www.boj.or.jp/mopo/mpmsche_minu/index.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270203-CB-ECB@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:🇪🇺 ECB 理事会（金融政策）
+DESCRIPTION:2/3〜2/4 開催（現地日付）。 （出所：ECB）
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270317-CB-ECB@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:🇪🇺 ECB 理事会（金融政策）
+DESCRIPTION:3/17〜3/18 開催（現地日付）。 （出所：ECB）
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270428-CB-ECB@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:🇪🇺 ECB 理事会（金融政策）
+DESCRIPTION:4/28〜4/29 開催（現地日付）。 （出所：ECB）
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270609-CB-ECB@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:🇪🇺 ECB 理事会（金融政策）
+DESCRIPTION:6/9〜6/10 開催（現地日付）。 （出所：ECB）
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270721-CB-ECB@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270723
+SUMMARY:🇪🇺 ECB 理事会（金融政策）
+DESCRIPTION:7/21〜7/22 開催（現地日付）。 （出所：ECB）
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270908-CB-ECB@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270910
+SUMMARY:🇪🇺 ECB 理事会（金融政策）
+DESCRIPTION:9/8〜9/9 開催（現地日付）。 （出所：ECB）
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027-CB-ECB@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:🇪🇺 ECB 理事会（金融政策）
+DESCRIPTION:10/27〜10/28 開催（現地日付）。 （出所：ECB）
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271215-CB-ECB@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271217
+SUMMARY:🇪🇺 ECB 理事会（金融政策）
+DESCRIPTION:12/15〜12/16 開催（現地日付）。 （出所：ECB）
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270204-CB-BOE@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🇬🇧 BOE 金融政策委員会（MPC）結果発表
+DESCRIPTION:2/4 開催（現地日付）。金融政策報告公表回。 
+ （出所：イングランド銀行）
+URL:https://www.bankofengland.co.uk/news/2026/september/mpc-dates-for-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-CB-BOE@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🇬🇧 BOE 金融政策委員会（MPC）結果発表
+DESCRIPTION:3/18 開催（現地日付）。 （出所：イングランド
+ 銀行）
+URL:https://www.bankofengland.co.uk/news/2026/september/mpc-dates-for-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270429-CB-BOE@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:🇬🇧 BOE 金融政策委員会（MPC）結果発表
+DESCRIPTION:4/29 開催（現地日付）。金融政策報告公表回。 
+ （出所：イングランド銀行）
+URL:https://www.bankofengland.co.uk/news/2026/september/mpc-dates-for-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270617-CB-BOE@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:🇬🇧 BOE 金融政策委員会（MPC）結果発表
+DESCRIPTION:6/17 開催（現地日付）。 （出所：イングランド
+ 銀行）
+URL:https://www.bankofengland.co.uk/news/2026/september/mpc-dates-for-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-CB-BOE@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:🇬🇧 BOE 金融政策委員会（MPC）結果発表
+DESCRIPTION:7/29 開催（現地日付）。金融政策報告公表回。 
+ （出所：イングランド銀行）
+URL:https://www.bankofengland.co.uk/news/2026/september/mpc-dates-for-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270916-CB-BOE@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:🇬🇧 BOE 金融政策委員会（MPC）結果発表
+DESCRIPTION:9/16 開催（現地日付）。 （出所：イングランド
+ 銀行）
+URL:https://www.bankofengland.co.uk/news/2026/september/mpc-dates-for-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-CB-BOE@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:🇬🇧 BOE 金融政策委員会（MPC）結果発表
+DESCRIPTION:11/4 開催（現地日付）。金融政策報告公表回。 
+ （出所：イングランド銀行）
+URL:https://www.bankofengland.co.uk/news/2026/september/mpc-dates-for-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271216-CB-BOE@financial-calendar.github.io
+DTSTAMP:20261209T112735Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:🇬🇧 BOE 金融政策委員会（MPC）結果発表
+DESCRIPTION:12/16 開催（現地日付）。 （出所：イングラン
+ ド銀行）
+URL:https://www.bankofengland.co.uk/news/2026/september/mpc-dates-for-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
